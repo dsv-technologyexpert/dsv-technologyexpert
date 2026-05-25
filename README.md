@@ -1,16 +1,29 @@
 ## Hi there 👋
 
-<!--
-**dsv-technologyexpert/dsv-technologyexpert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Enterprise AI Architect | GenAI | LLM Systems | Intelligent Automation
 
-Here are some ideas to get you started:
+Senior AI Architect with 15+ years of experience designing enterprise-scale AI/GenAI platforms, intelligent automation systems, and cloud-native architectures across Finance, Healthcare, Manufacturing, and enterprise shared services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Expertise
+- GenAI: GPT-4, Azure OpenAI, RAG, Agentic AI
+- AI Platforms: Enterprise AI architecture, LLM systems, copilots
+- Automation: UiPath, Blue Prism, Power Automate, IDP
+- Cloud: Azure, AWS, GCP, distributed systems
+- Engineering: Python, Java, C#, APIs, CI/CD
+
+## What I Build
+- Enterprise GenAI platforms (RAG + LLM orchestration)
+- AI-driven automation frameworks
+- Multi-agent workflow systems
+- Cloud-native AI landing zones
+- Enterprise AI governance models
+
+## Impact
+- Built 100+ enterprise automation & AI solutions
+- Reduced operational effort by 30–45%
+- Built GenAI platforms for 20+ enterprise workflows
+- Led 25+ member global engineering teams
+- Designed Azure AI enterprise landing zones
+
+## Focus
+Building scalable AI systems that connect enterprise data, automation, and intelligence into unified platforms.
